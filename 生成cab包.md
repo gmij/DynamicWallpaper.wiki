@@ -24,7 +24,7 @@ Usage: CABARC [options] command cabfile [@list] [files] [dest_dir]
 
 最后，在微软官方资料上，找到了一份相对有效的资料：https://social.msdn.microsoft.com/Forums/en-US/1b6d3cbe-22ba-450b-b48f-b5d4a2644ae4/how-to-create-cab-files-in-c?forum=windowsmobiledev
 
-对的，使用MSFTCompression.Core.Cab，直接在.net中集成即可，且可以直接添加一个目录。完美。
+对的，使用MSFTCompression.Core.Cab，直接在.net中集成即可(这个包是.NET Core 3.1的类库)，且可以直接添加一个目录。完美。
 
 ![image](https://github.com/gmij/DynamicWallpaper/assets/22893579/41fa6e92-a89b-4b14-a48b-7b5fcb9c42e7)
 
